@@ -1,9 +1,9 @@
 {
     "ns1": {
         "switch_id": "XTJ7987068436",
-        "memory_switch": 25.8,
+        "memory_switch": 25.7,
         "memory_switch_total": 64,
-        "memory_tf": 381,
+        "memory_tf": 370,
         "memory_tf_total": 954
     },
     "ns2": [],
@@ -111,7 +111,7 @@
             "exchange_rate": "1:1"
         }
     ],
-    "last_update_time": "2026-11-09 12:57:51",
+    "last_update_time": "2026-12-25 09:59:35",
     "games_played": [
         "哈迪斯",
         "蒸汽世界大劫掠2",
@@ -127,6 +127,7 @@
         "忍者印记",
         "战斗狂怒",
         "雨中冒险 回归",
+        "爆裂联盟",
         "狙击精英3",
         "马力欧足球：激战前锋",
         "舞力全开2022",
@@ -855,6 +856,27 @@
                 "lended_date": "",
                 "installed_on": "nintendo switch 1",
                 "id": "gamecard_32"
+            },
+            {
+                "cn_name": "火焰纹章engage",
+                "en_name": "Fire Emblem™ Engage",
+                "area": "港版-拼多多",
+                "type": "card",
+                "preview": "server\/previews\/gamecard\/engage.jpg",
+                "price_buy": 217.8,
+                "price_origin": 217.8,
+                "discount": "0%",
+                "bug_date": "2026-11-29",
+                "notes": "",
+                "ns1_ok": true,
+                "ns2_ok": true,
+                "virtual_card_out": false,
+                "game_delete": false,
+                "lended": false,
+                "lended_to": "",
+                "lended_date": "",
+                "installed_on": "nintendo switch 1",
+                "id": "gamecard_33"
             }
         ],
         "hong_kong": [
@@ -2106,7 +2128,7 @@
                 "price_origin": 1996,
                 "discount": "-60%",
                 "bug_date": "2026-11-08",
-                "notes": "銀白鋼鐵X THE OUT OF GUNVOLT",
+                "notes": "銀白鋼鐵X THE OUT OF GUNVOLT，银白钢铁1",
                 "ns1_ok": true,
                 "ns2_ok": true,
                 "virtual_card_out": false,
@@ -2302,7 +2324,7 @@
                 "type": "digital",
                 "area": "欧区",
                 "is_dlc": false,
-                "preview": "server\/previews\/poland\/48.jpg",
+                "preview": "server\/previews\/poland\/49.jpg",
                 "price_buy": 40,
                 "price_origin": 200,
                 "discount": "-80%",
@@ -3427,6 +3449,28 @@
                 "lended_date": "",
                 "installed_on": "nintendo switch 1",
                 "id": "brazil_34"
+            },
+            {
+                "cn_name": "哈迪斯II",
+                "en_name": "Hades II",
+                "type": "digital",
+                "area": "美区",
+                "is_dlc": false,
+                "preview": "server\/previews\/brazil\/hades2.jpg",
+                "price_buy": 65.94,
+                "price_origin": 109.9,
+                "discount": "-40%",
+                "bug_date": "2026-12-24",
+                "notes": "",
+                "ns1_ok": true,
+                "ns2_ok": true,
+                "virtual_card_out": false,
+                "game_delete": false,
+                "lended": false,
+                "lended_to": "",
+                "lended_date": "",
+                "installed_on": "nintendo switch 1",
+                "id": "brazil_35"
             }
         ],
         "mexico": [
